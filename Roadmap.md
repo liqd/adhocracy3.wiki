@@ -1,14 +1,14 @@
-# 0.5: End of September
+## 0.5: End of September
 
-## Goal
+### Goal
 
 polish meinberlin
 
-## KPIs
+### KPIs
 
 - project managers can create all currently available process types on meinberlin
 
-## Features
+### Features
 
 - we know how to continue with redesign
 - navigation between processes
